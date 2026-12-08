@@ -1,0 +1,61 @@
+{
+  "intents": [
+    {
+      "patterns": [
+        "hello",
+        "hi",
+        "good morning"
+      ],
+      "responses": [
+        "Hello! Welcome to our college enquiry chatbot."
+      ]
+    },
+    {
+      "patterns": [
+        "what courses are available",
+        "courses offered",
+        "available courses"
+      ],
+      "responses": [
+        "We offer various undergraduate and postgraduate courses."
+      ]
+    },
+    {
+      "patterns": [
+        "how can i apply for admission",
+        "admission process",
+        "how to join college"
+      ],
+      "responses": [
+        "You can apply for admission through the college admission office."
+      ]
+    },
+    {
+      "patterns": [
+        "is hostel available",
+        "hostel facilities"
+      ],
+      "responses": [
+        "Yes, hostel facilities are available for students."
+      ]
+    },
+    {
+      "patterns": [
+        "where is the college",
+        "college location"
+      ],
+      "responses": [
+        "The college is located in Tamil Nadu."
+      ]
+    },
+    {
+      "patterns": [
+        "how can i contact the college",
+        "college contact"
+      ],
+      "responses": [
+        "You can contact the college office for further information."
+      ]
+    }
+  ]
+}
